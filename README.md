@@ -17,14 +17,14 @@
 
 > [!IMPORTANT]
 > **Vitrine Technologique & Tremplin R&D (`0xcyberlitech.com`)**
-> Ce dépôt présente un **aperçu visuel et architectural** du **SOC Cockpit Extreme HUD v5.5** (38 tuiles télémétriques temps réel, défense en profondeur 24h/24) conçu et opéré au sein de l'Atelier **0xCyberLiTech**.
-> L'étude d'ingénierie complète, la matrice des 38 tuiles, la chaîne de riposte noyau et l'architecture des 19 gardiens CI/CD sont publiées sur le portail officiel :
+> Ce dépôt présente un **aperçu visuel et architectural** du **SOC Cockpit Extreme HUD v5.5** (tuiles télémétriques temps réel, défense en profondeur 24h/24) conçu et opéré au sein de l'Atelier **0xCyberLiTech**.
+> L'étude d'ingénierie complète, la matrice des tuiles, la chaîne de riposte noyau et l'architecture des 19 gardiens CI/CD sont publiées sur le portail officiel :
 > - [**Livre Blanc R&D : Architecture du SOC Cockpit Extreme HUD v5.5**](https://0xcyberlitech.com/soc-rd.html)
 > - [**Portail Souverain 0xCyberLiTech : Vue d'ensemble du Double Sanctuaire**](https://0xcyberlitech.com/)
 
 ---
 
-## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 01 // POSTE DE COMMANDEMENT WAR ROOM — EXTREME HUD v5.5 (38 TUILES)
+## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 01 // POSTE DE COMMANDEMENT WAR ROOM — EXTREME HUD v5.5 (COCKPIT MULTI-TUILES)
 <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
 
 <div align="center">
@@ -43,7 +43,7 @@
 | Pilier Architectural | Spécification en Production | Approfondissement |
 |:---|:---|:---:|
 | **01 · Défense Active Exposée 24/7** | Corrélation temps réel **Suricata IDS** (90 000+ signatures ET Open), **CrowdSec AppSec WAF**, **Wazuh SIEM** et **Fail2ban** avec bannissement noyau sub-seconde. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
-| **02 · Architecture 38 Tuiles & Studio Back-Office** | **38 tuiles télémétriques** réparties sur **5 pages et 13 sous-onglets**, gouvernées par le **Studio Back-Office** à grille aimantée et 10 gabarits maîtres (`G-1` à `G-10`). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
+| **02 · Architecture Modulaire & Studio Back-Office** | **Tuiles télémétriques** réparties sur **5 pages et 13 sous-onglets**, gouvernées par le **Studio Back-Office** à grille aimantée et 10 gabarits maîtres (`G-1` à `G-10`). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
 | **03 · Dette Technique Zéro (`<= 400 Lignes`)** | Code **100 % Vanilla JS ES2024 / CSS3** sans aucune dépendance NPM. Chaque module respecte strictement le plafond de `400` lignes vérifié par AST. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
 | **04 · Armure Qualité : 19 Gardiens & Edge E2E** | **19 Gardiens déterministes CI/CD** doublés de bancs hostiles sous **Microsoft Edge Headless réel** (audit géométrique DOM, parité Studio ↔ Cockpit, résilience sinistre `< 5 min`). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
 
@@ -54,7 +54,7 @@ flowchart LR
     SURI --> WAZUH["[SIEM] Wazuh SIEM & SIGMA<br/>Correlation Temps Reel"]
     CROWD --> WAZUH
     WAZUH --> BAN["[KERNEL] Riposte Noyau < 1s<br/>nftables / Fail2ban"]
-    WAZUH --> HUD["[HUD] Cockpit Extreme HUD v5.5<br/>38 Tuiles · Studio Back-Office"]
+    WAZUH --> HUD["[HUD] Cockpit Extreme HUD v5.5<br/>Studio Back-Office & Tuiles"]
 ```
 
 ---
@@ -69,10 +69,10 @@ flowchart LR
 | [![Kill Chain Corridor](assets/soc-killchain-corridor-2d.png)](https://0xcyberlitech.com/soc-rd.html) | [![Kill Chain 3D](assets/soc-killchain-3d-elevation.png)](https://0xcyberlitech.com/soc-rd.html) |
 | *Qualification instantanée du niveau de menace, phases MITRE ATT&CK et riposte pare-feu.* | *Projection volumétrique des flux d'inspection, bargraphes LED normalisés et télémétrie temps réel.* |
 
-| **Studio Back-Office & Catalogue des 38 Tuiles** | **Géo-Radar Vectoriel & Traçage Balistique** |
+| **Studio Back-Office & Catalogue des Tuiles** | **Géo-Radar Vectoriel & Traçage Balistique** |
 |:---:|:---:|
 | [![Studio Back-Office](assets/soc-studio-catalogue-preview.png)](https://0xcyberlitech.com/soc-rd.html) | [![Geo Radar](assets/soc-geomap-radar.png)](https://0xcyberlitech.com/soc-rd.html) |
-| *Configuration souveraine des étagères, du catalogue des 38 tuiles et des 10 gabarits maîtres.* | *Projection cartographique temps réel des vecteurs d'attaque, ASN hostiles et blocages.* |
+| *Configuration souveraine des étagères, du catalogue des tuiles et des 10 gabarits maîtres.* | *Projection cartographique temps réel des vecteurs d'attaque, ASN hostiles et blocages.* |
 
 </div>
 
