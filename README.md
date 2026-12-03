@@ -42,7 +42,7 @@
 
 | Pilier Architectural | Spécification en Production | Approfondissement |
 |:---|:---|:---:|
-| **01 · Défense Active Exposée 24/7** | Corrélation temps réel **Suricata IDS** (90 000+ signatures ET Open), **CrowdSec AppSec WAF**, **Wazuh SIEM** et **Fail2ban** avec bannissement noyau sub-seconde. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
+| **01 · Défense Active Exposée 24/7** | Corrélation temps réel **Suricata IDS** (90 000+ signatures ET Open), **CrowdSec AppSec WAF**, **agents EDR noyau Falco `modern_ebpf` (4/4 VMs)**, **Wazuh SIEM** et **Fail2ban** avec bannissement noyau sub-seconde. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
 | **02 · Architecture Modulaire & Studio Back-Office** | **Tuiles télémétriques** réparties sur **5 pages et 13 sous-onglets**, gouvernées par le **Studio Back-Office** à grille aimantée et 10 gabarits maîtres (`G-1` à `G-10`). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
 | **03 · Dette Technique Zéro (`<= 400 Lignes`)** | Code **100 % Vanilla JS ES2024 / CSS3** sans aucune dépendance NPM. Chaque module respecte strictement le plafond de `400` lignes vérifié par AST. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
 | **04 · Armure Qualité : 19 Gardiens & Edge E2E** | **19 Gardiens déterministes CI/CD** doublés de bancs hostiles sous **Microsoft Edge Headless réel** (audit géométrique DOM, parité Studio ↔ Cockpit, résilience sinistre `< 5 min`). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Livre Blanc SOC" />](https://0xcyberlitech.com/soc-rd.html) |
@@ -51,7 +51,7 @@
 flowchart LR
     NET["[WAN] Trafic Internet Entrant"] --> SURI["[IDS] Suricata IDS<br/>90 000+ Signatures"]
     NET --> CROWD["[WAF] CrowdSec AppSec<br/>WAF & CTI"]
-    SURI --> WAZUH["[SIEM] Wazuh SIEM & SIGMA<br/>Correlation Temps Reel"]
+    SURI --> WAZUH["[SIEM] Wazuh SIEM, SIGMA & Falco eBPF<br/>Correlation Temps Reel (4/4 VMs)"]
     CROWD --> WAZUH
     WAZUH --> BAN["[KERNEL] Riposte Noyau < 1s<br/>nftables / Fail2ban"]
     WAZUH --> HUD["[HUD] Cockpit Extreme HUD v5.5<br/>Studio Back-Office & Tuiles"]
